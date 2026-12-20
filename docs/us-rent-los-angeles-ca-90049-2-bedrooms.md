@@ -1,0 +1,12 @@
+# 93 2-Bedroom Apartments for Rent in ZIP 90049 (Los Angeles area)
+
+> 2-Bedroom Apartments for Rent in ZIP 90049 (Los Angeles area): 93 listings, from $2,888. Median $4,395/mo. Prices in USD per month. Figures from active…
+
+## Key figures
+
+1. How many 2-bedroom apartments for rent in ZIP 90049 (Los Angeles area) are there? 93 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom apartments for rent in ZIP 90049 (Los Angeles area)? There are 93 2-bedroom apartments for rent in ZIP 90049 (Los Angeles area) today. The median rent is $4,395 per month; 8 in 10 are between $2,995 and $6,439. Per sq ft: $3.14.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/los-angeles-ca/90049/2-bedrooms](https://www.aptologia.com/us/rent/los-angeles-ca/90049/2-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
